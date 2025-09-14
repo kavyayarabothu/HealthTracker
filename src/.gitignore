@@ -1,0 +1,12 @@
+/target/
+/.idea/
+/.vscode/
+*.iml
+*.class
+*.log
+*.db
+*.jar
+*.war
+
+
+/src/main/resources/application.properties
